@@ -1,32 +1,34 @@
 # Atul Singh
 ### Software Engineer · Full-stack & AI Systems
 
-I build software people enjoy using.
+I'm a software engineer interested in building reliable products, exploring emerging technologies, and solving interesting engineering problems.
 
-Software engineer at **Ednius**, working across the stack on web applications and AI-powered systems. Interested in building reliable products, exploring AI/LLMs, and solving interesting engineering problems.
-
-- 💻 Building web and AI applications.
-- 🧠 Exploring multi-agent systems, distributed systems, and LLM evaluation.
-- 🌱 Contributing to open source and developer communities.
-- 🤝 Co-organizer at FlutterFlow Developer Group.
+- Working across full-stack development and AI-powered applications.
+- Exploring multi-agent systems, distributed systems, and LLM evaluation.
+- Contributing to open source and developer communities.
+- Co-organizer at FlutterFlow Developer Group.
 
 ### Tech Stack
 
-**Languages**  
+**Languages**
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-**Development**  
+**Development**
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**AI, Cloud & Data**  
+**AI, Cloud & Data**
+
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
@@ -45,10 +47,4 @@ Software engineer at **Ednius**, working across the stack on web applications an
 
 ### Connect
 
-[Portfolio](https://workwithatul.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/atul-singh-1091131ba/) · [GitHub](https://github.com/chatbot-1) · [X](https://twitter.com/itsmeatul_) · [Instagram](https://instagram.com/justtatul)
-
----
-
-<p align="center">
-  <i>Building things that matter.</i>
-</p>
+[Portfolio](https://workwithatul.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/atul-singh-1091131ba/) · [X](https://x.com/dirthief_)
